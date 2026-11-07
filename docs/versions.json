@@ -1,5 +1,5 @@
 {
-  "total": 720,
+  "total": 723,
   "versions": [
     {
       "version": "8.6.0beta3",
@@ -50,6 +50,14 @@
       "path": "docs/8.6.0alpha1.md"
     },
     {
+      "version": "8.6.0RC5",
+      "major": "8",
+      "minor": "8.6",
+      "stage": "rc",
+      "date": "05 November 2026",
+      "path": "docs/8.6.0RC5.md"
+    },
+    {
       "version": "8.6.0RC4",
       "major": "8",
       "minor": "8.6",
@@ -72,6 +80,14 @@
       "stage": "rc",
       "date": "24 September 2026",
       "path": "docs/8.6.0RC2.md"
+    },
+    {
+      "version": "8.5.13RC1",
+      "major": "8",
+      "minor": "8.5",
+      "stage": "rc",
+      "date": "05 November 2026",
+      "path": "docs/8.5.13RC1.md"
     },
     {
       "version": "8.5.12RC1",
@@ -376,6 +392,14 @@
       "stage": "stable",
       "date": "20 Nov 2025",
       "path": "docs/8.5.0.md"
+    },
+    {
+      "version": "8.4.28RC1",
+      "major": "8",
+      "minor": "8.4",
+      "stage": "rc",
+      "date": "05 November 2026",
+      "path": "docs/8.4.28RC1.md"
     },
     {
       "version": "8.4.27RC1",
