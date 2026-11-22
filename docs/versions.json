@@ -1,5 +1,5 @@
 {
-  "total": 724,
+  "total": 729,
   "versions": [
     {
       "version": "8.6.0beta3",
@@ -90,12 +90,28 @@
       "path": "docs/8.6.0RC2.md"
     },
     {
+      "version": "8.6.0",
+      "major": "8",
+      "minor": "8.6",
+      "stage": "stable",
+      "date": "19 Nov 2026",
+      "path": "docs/8.6.0.md"
+    },
+    {
       "version": "8.5.13RC1",
       "major": "8",
       "minor": "8.5",
       "stage": "rc",
       "date": "05 November 2026",
       "path": "docs/8.5.13RC1.md"
+    },
+    {
+      "version": "8.5.13",
+      "major": "8",
+      "minor": "8.5",
+      "stage": "stable",
+      "date": "19 Nov 2026",
+      "path": "docs/8.5.13.md"
     },
     {
       "version": "8.5.12RC1",
@@ -408,6 +424,14 @@
       "stage": "rc",
       "date": "05 November 2026",
       "path": "docs/8.4.28RC1.md"
+    },
+    {
+      "version": "8.4.28",
+      "major": "8",
+      "minor": "8.4",
+      "stage": "stable",
+      "date": "19 Nov 2026",
+      "path": "docs/8.4.28.md"
     },
     {
       "version": "8.4.27RC1",
@@ -880,6 +904,14 @@
       "stage": "rc",
       "date": "26 Sep 2024",
       "path": "docs/8.4.0RC1.md"
+    },
+    {
+      "version": "8.3.37",
+      "major": "8",
+      "minor": "8.3",
+      "stage": "stable",
+      "date": "19 Nov 2026",
+      "path": "docs/8.3.37.md"
     },
     {
       "version": "8.3.36",
@@ -1424,6 +1456,14 @@
       "stage": "stable",
       "date": "23 Nov 2023",
       "path": "docs/8.3.0.md"
+    },
+    {
+      "version": "8.2.36",
+      "major": "8",
+      "minor": "8.2",
+      "stage": "stable",
+      "date": "19 Nov 2026",
+      "path": "docs/8.2.36.md"
     },
     {
       "version": "8.2.35",
